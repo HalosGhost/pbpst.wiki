@@ -1,0 +1,48 @@
+Feel free to add links to packages and installation/building instructions here.
+
+Dependencies
+============
+
+Versions of all dependencies are not tested. ``pbpst`` may compile and function just fine with older versions, but upstream only tests against the latest versions of all dependencies.
+
+Put more plainly, keep everything up-to-date and it should JustWork™.
+
+Runtime
+-------
+- `libjansson <http://www.digip.org/jansson/>`_
+- `libcurl <http://curl.haxx.se/>`_
+
+Buildtime
+---------
+- `clang <http://clang.llvm.org/>`_ - any ISO C11-compliant compiler *
+- `python-sphinx <https://pypi.python.org/pypi/Sphinx>`_ - only for the man pages
+- `tup <http://gittup.org/tup/>`_ - our underlying build-system
+
+(though you will need to use custom ``CFLAGS`` as well; upstream only tests with ``clang``)
+
+From Scratch
+============
+
+Once you have all the dependencies installed and you are ready to go, you can run ``./configure`` to give you a solid idea if the build will succeed (note that it makes a few assumptions about how the host system is structured, so it is not a guarantee about whether or not the build will succeed). You can also use ``./configure`` to modify some build options without needing to manually interact with Tup. Once you are satisfied the rest of the build process is quite simple:
+
+.. code:: console
+
+    $ make
+    # make DESTDIR=dest PREFIX=pre install
+
+You will find all the resultant build files in ``dist``.
+
+Arch Linux
+==========
+
+Since upstream actually does development on Arch, most of the heavy lifting for Arch users has already been done.
+
+Pre-Built
+---------
+
+You can install ``pbpst`` from the `[community] repository <https://www.archlinux.org/packages/community/x86_64/pbpst/>`_.
+
+Hand-Crafted
+------------
+
+You can install ``pbpst-git`` from the `AUR <https://aur.archlinux.org/packages/pbpst-git/>`_ (it tracks ``pbpst``'s master branch).
