@@ -17,6 +17,7 @@ Buildtime
 - `clang <http://clang.llvm.org/>`_ - any ISO C11-compliant compiler *
 - `python-sphinx <https://pypi.python.org/pypi/Sphinx>`_ - only for the man pages
 - `tup <http://gittup.org/tup/>`_ - our underlying build-system
+   - ``tup`` also expects the FUSE filesystem module to be loaded
 
 (though you will need to use custom ``CFLAGS`` as well; upstream only tests with ``clang``)
 
