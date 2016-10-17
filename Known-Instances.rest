@@ -1,0 +1,9 @@
++-----------------------+---------+
+| URL                   | Active? |
++-----------------------+---------+
+|https://ptpb.pw        |No       |
++-----------------------+---------+
+|https://pb.gehidore.net|Yes *    |
++-----------------------+---------+
+
+The ``*`` denotes which instance is the current default provider in ``master/HEAD``
