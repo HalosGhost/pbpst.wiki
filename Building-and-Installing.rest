@@ -29,10 +29,12 @@ Once you have all the dependencies installed and you are ready to go, you can ru
 
 .. code:: console
 
+    $ ./configure --prefix=pre
     $ make
-    # make DESTDIR=dest PREFIX=pre install
+    $ make DESTDIR=dest PREFIX=pre install
 
-You will find all the resultant build files in ``dist``.
+You will find all the resultant build files in ``dist`` (you may need to run the ``install`` target with root permissions depending on the permissions set on destination you specify).
+Note that, in order to have internationalization function properly, you must specify the prefix both in the ``./configure`` step and in the ``install`` step (``pbpst`` needs to know the location of the message catalogs at compile-time).
 
 Arch Linux
 ==========
