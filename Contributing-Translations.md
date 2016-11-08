@@ -36,7 +36,7 @@ This can be done with something as simple as ``vim`` or as powerful as ``poedit`
 
 # Submit your translation
 
-You can either commit the code on your fork and open a PR, or you can generate a patch file with ``git diff`` and attach it to an issue here proposing the translation.
+You can either commit the code on your fork and open a PR, or you can generate a patch file with ``git diff`` and attach it to an issue here proposing the translation (or an email sent to the repo owner).
 
 Though PRs are preferred because they make the workflow simpler upstream, whichever works best for you is fine!
 
