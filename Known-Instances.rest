@@ -5,5 +5,7 @@
 +-----------------------+---------+
 |https://pb.gehidore.net|Yes      |
 +-----------------------+---------+
+|https://pb.argp.in     |Yes      |
++-----------------------+---------+
 
 The ``*`` denotes which instance is the current default provider in ``master/HEAD``
