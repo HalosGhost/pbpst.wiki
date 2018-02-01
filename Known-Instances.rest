@@ -3,9 +3,9 @@
 +-----------------------+---------+
 |https://ptpb.pw        |Yes *    |
 +-----------------------+---------+
-|https://pb.gehidore.net|No       |
+|https://pb.gehidore.net|Yes      |
 +-----------------------+---------+
-|https://pb.argp.in     |Yes      |
+|https://pb.argp.in     |No       |
 +-----------------------+---------+
 
 The ``*`` denotes which instance is the current default provider in ``master/HEAD``
