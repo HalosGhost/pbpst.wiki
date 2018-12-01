@@ -56,4 +56,4 @@ Install the required dependencies:
 
     # apt install libjansson-dev libcurl4-openssl-dev clang python3-sphinx
 
-And follow the `From Scratch <From Scratch_>`_ section. Compilation was tested with ``Debian 9`` and ``clang 3.8``.
+And follow the `From Scratch <From Scratch_>`_ section. Compilation was tested with ``Debian 9``, ``clang-3.8`` and `clang-6.0`.
