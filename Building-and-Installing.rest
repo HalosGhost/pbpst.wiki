@@ -22,7 +22,7 @@ Buildtime
 From Scratch
 ============
 
-Once you have all the dependencies installed and you are ready to go, you can run ``./configure`` to give you a solid idea if the build will succeed (note that it makes a few assumptions about how the host system is structured, so it is not a guarantee about whether or not the build will succeed). You can also use ``./configure`` to modify some build options without needing to manually interact with Tup. Once you are satisfied the rest of the build process is quite simple:
+Once you have all the dependencies installed and you are ready to go, you can run ``./configure`` to give you a solid idea if the build will succeed (note that it makes a few assumptions about how the host system is structured, so it is not a guarantee about whether or not the build will succeed). You can also use ``./configure`` to modify some build options without needing to manually interact with the ``Makefile``. Once you are satisfied the rest of the build process is quite simple:
 
 .. code:: console
 
